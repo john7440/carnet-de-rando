@@ -2,7 +2,7 @@
 
 Planificateur de randonnées dans les Alpes françaises, propulsé par Claude. On décrit sa sortie en une phrase (« deux jours dans le Beaufortain avec une nuit au bord d'un lac ») ; l'assistant choisit les étapes et les refuges, relève la météo au point haut et trace chaque jour sur les sentiers de l'IGN, avec son profil d'altitude
 
-**[Ouvrir l'application](https://ADRESSE-DU-SITE)** · **[Wiki technique](../../wiki)** · projet personnel, sans publicité ni traceur · code source privé
+**[Ouvrir l'application](https://carnet-de-rando.carnet-de-rando.workers.dev)** · **[Wiki technique](../../wiki)** · projet personnel, sans publicité ni traceur · code source privé
 
 ![Accueil](captures/accueil.webp)
 
