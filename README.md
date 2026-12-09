@@ -30,6 +30,7 @@ Serveur (Cloudflare Workers) ──► Claude, avec des outils exécutés par le
    │                                • météo               → Open-Meteo
    │                                • distance, dénivelé  → itinéraire piéton et altitudes IGN
    │                                • itinéraire final    → schéma JSON strict
+   │                                • demande écartée     → hors sujet ou hors Alpes
    ▼
 Profils d'altitude, tracés et prévisions recalculés par le serveur, puis envoyés à l'appli
 ```
@@ -50,7 +51,7 @@ Profils d'altitude, tracés et prévisions recalculés par le serveur, puis envo
 |---|---|
 | Génération d'un itinéraire | 4 à 8 allers-retours avec les outils, généralement moins d'une minute |
 | Page d'accueil | 82 Ko de JavaScript compressé, la carte se charge avec l'itinéraire |
-| Tests | 48 tests unitaires (mesure des étapes, validation, export GPX, carte hors réseau, typographie) et 5 scénarios de génération vérifiés automatiquement |
+| Tests | 54 tests unitaires (mesure des étapes, validation, boucle avec Claude, export GPX, carte hors réseau, typographie) et 8 scénarios de génération vérifiés automatiquement, dont 3 demandes à écarter |
 | Lighthouse | 100 / 100 / 100 / 100 sur l'accueil et les mentions légales, mobile et ordinateur ; page d'itinéraire à 100 partout sur ordinateur ([détail](../../wiki/Performance-et-Lighthouse)) |
 
 ## Mesures Lighthouse
