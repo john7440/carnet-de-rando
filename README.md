@@ -70,7 +70,7 @@ Version de production, Lighthouse 13.7, parcours complet : accueil avec une sort
 
 ## Avertissement
 
-Les itinéraires sont générés automatiquement et restent indicatifs : vérifie toujours le sentier sur une carte IGN et les conditions auprès du refuge ou de l'office de tourisme avant de partir. En cas d'accident en montagne, appelle le 112
+Les itinéraires sont générés automatiquement et restent indicatifs : vérifiez toujours le sentier sur une carte IGN et les conditions auprès du refuge ou de l'office de tourisme avant de partir. En cas d'accident en montagne, appelez le 112
 
 ## Sources et crédits
 
